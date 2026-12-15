@@ -1,0 +1,43 @@
+{
+  "name": "lumio-template-designer",
+  "version": "1.0.0",
+  "description": "Backend API for designing beautiful, email-client-safe HTML templates for lumioemail.com",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "preview:gallery": "tsx scripts/gallery.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jassi771/Template-Designer-for-LumioEmail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jassi771/Template-Designer-for-LumioEmail/issues"
+  },
+  "homepage": "https://github.com/jassi771/Template-Designer-for-LumioEmail#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@fastify/cors": "^11.4.3",
+    "better-sqlite3": "^13.2.0",
+    "fastify": "^5.12.9",
+    "mjml": "^5.4.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/mjml": "^5.4.2",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
